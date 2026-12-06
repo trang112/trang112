@@ -38,4 +38,4 @@ Background in Finance & Economics (Master, Ritsumeikan University, Japan – MEX
 
 ### 📈 GitHub activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=trang112&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" height="160" />
+<img src="https://streak-stats.demolab.com?user=trang112&hide_border=true" alt="GitHub streak" height="160" />
