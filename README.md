@@ -17,6 +17,7 @@ Background in Finance & Economics (Master, Ritsumeikan University, Japan – MEX
 
 ### 🤝 Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trang-bui-93467115b/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:trangbui112ftu@gmail.com)
 
 ### 🧰 Toolkit
@@ -35,7 +36,3 @@ Background in Finance & Economics (Master, Ritsumeikan University, Japan – MEX
 | [Ads & Player Behaviour Data Platform](https://github.com/trang112/Marketing-automation-project) | Daily Airflow pipeline joining Meta, TikTok and Google Ads spend with 25 in-game player events into analysis-ready BigQuery tables, with data-quality checks and alerts |
 | [YouTube Analytics Pipeline](https://github.com/trang112/youtube_api_data) | ETL from the YouTube Data API to BigQuery for 9 Vietnamese artists (2,000+ videos), scheduled twice daily |
 | Mobile Game Analytics ([dashboard](https://shorturl.at/LlDKy)) | Monetization funnel, D0–D7 retention cohorts and RFM segmentation for ~73K players in Power BI |
-
-### 📈 GitHub activity
-
-<img src="https://streak-stats.demolab.com?user=trang112&hide_border=true" alt="GitHub streak" height="160" />
