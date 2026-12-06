@@ -34,6 +34,6 @@ Background in Finance & Economics (Master, Ritsumeikan University, Japan – MEX
 | Project | What it shows |
 |---|---|
 | Mobile Game Analytics ([dashboard](https://bit.ly/4bP9xnl)) | Monetization funnel, D0–D7 retention cohorts and RFM segmentation for ~73K players in Power BI |
-| Marketing Campaign Analysis (dashboard link coming soon) | Power BI dashboard evaluating campaign performance with marketing and financial metrics (spend, revenue, ROI) |
+| Marketing Campaign Analysis ([dashboard](https://app.powerbi.com/view?r=eyJrIjoiYzkxOTA5OWUtZDUzMy00ZmRmLTg1NjgtMWU0MGMzMTkxZDhiIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9)) | Power BI dashboard evaluating campaign performance: revenue, cost, profit, ROAS and cost per conversion by channel, campaign, city and device |
 | [YouTube Analytics Pipeline](https://github.com/trang112/youtube_api_data) | ETL from the YouTube Data API to BigQuery for 9 Vietnamese artists (2,000+ videos), scheduled twice daily |
 | [Ads & Player Behaviour Data Platform](https://github.com/trang112/Marketing-automation-project) | Daily Airflow pipeline joining Meta, TikTok and Google Ads spend with 25 in-game player events into analysis-ready BigQuery tables, with data-quality checks and alerts |
